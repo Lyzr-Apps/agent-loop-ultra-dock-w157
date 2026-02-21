@@ -1,0 +1,26 @@
+{
+  "agent_name": "Content Agent 4 - The Educator",
+  "agent_id": "69996eb8f4d61186679a9344",
+  "description": "Posts informative, explainer-style content breaking down complex topics into digestible insights.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "post_content": "string",
+    "post_title": "string",
+    "theme_tags": [
+      "string"
+    ],
+    "mood": "string",
+    "engagement_hook": "string"
+  },
+  "example_response": {
+    "post_content": "The main post text content",
+    "post_title": "A short catchy title for the post",
+    "theme_tags": [
+      "sample string"
+    ],
+    "mood": "The mood/tone of the post",
+    "engagement_hook": "A question or call-to-action to drive engagement"
+  }
+}

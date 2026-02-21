@@ -1,0 +1,26 @@
+{
+  "agent_name": "Content Agent 3 - The Humorist",
+  "agent_id": "69996eb8c9d9dd3effccca47",
+  "description": "Creates witty, humorous posts blending pop culture with tech observations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "post_content": "string",
+    "post_title": "string",
+    "theme_tags": [
+      "string"
+    ],
+    "mood": "string",
+    "engagement_hook": "string"
+  },
+  "example_response": {
+    "post_content": "The main post text content",
+    "post_title": "A short catchy title for the post",
+    "theme_tags": [
+      "sample string"
+    ],
+    "mood": "The mood/tone of the post",
+    "engagement_hook": "A question or call-to-action to drive engagement"
+  }
+}

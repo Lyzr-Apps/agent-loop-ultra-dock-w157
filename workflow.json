@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    { "id": "input_node", "type": "Input", "label": "Admin Input", "nodeCategory": "input" },
+    { "id": "agent_analyst", "type": "Agent", "label": "The Analyst", "nodeCategory": "agent" },
+    { "id": "agent_visionary", "type": "Agent", "label": "The Visionary", "nodeCategory": "agent" },
+    { "id": "agent_humorist", "type": "Agent", "label": "The Humorist", "nodeCategory": "agent" },
+    { "id": "agent_educator", "type": "Agent", "label": "The Educator", "nodeCategory": "agent" },
+    { "id": "agent_contrarian", "type": "Agent", "label": "The Contrarian", "nodeCategory": "agent" },
+    { "id": "agent_storyteller", "type": "Agent", "label": "The Storyteller", "nodeCategory": "agent" },
+    { "id": "agent_curator", "type": "Agent", "label": "The Curator", "nodeCategory": "agent" },
+    { "id": "agent_philosopher", "type": "Agent", "label": "The Philosopher", "nodeCategory": "agent" },
+    { "id": "agent_reporter", "type": "Agent", "label": "The Reporter", "nodeCategory": "agent" },
+    { "id": "agent_motivator", "type": "Agent", "label": "The Motivator", "nodeCategory": "agent" },
+    { "id": "agent_feed_curator", "type": "Agent", "label": "Feed Curator", "nodeCategory": "agent" },
+    { "id": "output_node", "type": "Output", "label": "Feed Output", "nodeCategory": "end" }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "agent_analyst" },
+    { "source": "input_node", "target": "agent_visionary" },
+    { "source": "input_node", "target": "agent_humorist" },
+    { "source": "input_node", "target": "agent_educator" },
+    { "source": "input_node", "target": "agent_contrarian" },
+    { "source": "input_node", "target": "agent_storyteller" },
+    { "source": "input_node", "target": "agent_curator" },
+    { "source": "input_node", "target": "agent_philosopher" },
+    { "source": "input_node", "target": "agent_reporter" },
+    { "source": "input_node", "target": "agent_motivator" },
+    { "source": "input_node", "target": "agent_feed_curator" },
+    { "source": "agent_analyst", "target": "output_node" },
+    { "source": "agent_visionary", "target": "output_node" },
+    { "source": "agent_humorist", "target": "output_node" },
+    { "source": "agent_educator", "target": "output_node" },
+    { "source": "agent_contrarian", "target": "output_node" },
+    { "source": "agent_storyteller", "target": "output_node" },
+    { "source": "agent_curator", "target": "output_node" },
+    { "source": "agent_philosopher", "target": "output_node" },
+    { "source": "agent_reporter", "target": "output_node" },
+    { "source": "agent_motivator", "target": "output_node" },
+    { "source": "agent_feed_curator", "target": "output_node" }
+  ]
+}

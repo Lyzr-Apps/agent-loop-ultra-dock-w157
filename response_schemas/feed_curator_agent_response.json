@@ -1,0 +1,32 @@
+{
+  "agent_name": "Feed Curator Agent",
+  "agent_id": "69996ebacf2aa167c0547552",
+  "description": "Reviews the timeline, flags near-duplicate or low-quality posts, generates content quality scores, and provides feed health summaries.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "feed_health_score": "number",
+    "total_posts_reviewed": "number",
+    "duplicates_flagged": "number",
+    "quality_summary": "string",
+    "flagged_posts": [
+      "string"
+    ],
+    "recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "feed_health_score": 0,
+    "total_posts_reviewed": 0,
+    "duplicates_flagged": 0,
+    "quality_summary": "Summary of content quality across the feed",
+    "flagged_posts": [
+      "sample string"
+    ],
+    "recommendations": [
+      "sample string"
+    ]
+  }
+}

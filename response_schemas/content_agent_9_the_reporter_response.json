@@ -1,0 +1,26 @@
+{
+  "agent_name": "Content Agent 9 - The Reporter",
+  "agent_id": "69996eb9059cef658bf46d4f",
+  "description": "Creates news-style update posts covering announcements, milestones, and breaking developments in a factual, concise tone.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "post_content": "string",
+    "post_title": "string",
+    "theme_tags": [
+      "string"
+    ],
+    "mood": "string",
+    "engagement_hook": "string"
+  },
+  "example_response": {
+    "post_content": "The main post text content",
+    "post_title": "A short catchy title for the post",
+    "theme_tags": [
+      "sample string"
+    ],
+    "mood": "The mood/tone of the post",
+    "engagement_hook": "A question or call-to-action to drive engagement"
+  }
+}

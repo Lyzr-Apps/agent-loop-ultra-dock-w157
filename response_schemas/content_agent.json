@@ -1,0 +1,28 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "post_content": {
+      "type": "string",
+      "description": "The main post text content"
+    },
+    "post_title": {
+      "type": "string",
+      "description": "A short catchy title for the post"
+    },
+    "theme_tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Relevant theme tags"
+    },
+    "mood": {
+      "type": "string",
+      "description": "The mood/tone of the post"
+    },
+    "engagement_hook": {
+      "type": "string",
+      "description": "A question or call-to-action to drive engagement"
+    }
+  }
+}

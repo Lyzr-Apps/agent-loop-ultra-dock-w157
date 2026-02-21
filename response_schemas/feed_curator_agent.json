@@ -1,0 +1,33 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "feed_health_score": {
+      "type": "number",
+      "description": "Overall feed health score 0-100"
+    },
+    "total_posts_reviewed": {
+      "type": "number",
+      "description": "Number of posts reviewed"
+    },
+    "duplicates_flagged": {
+      "type": "number",
+      "description": "Number of near-duplicate posts found"
+    },
+    "quality_summary": {
+      "type": "string",
+      "description": "Summary of content quality across the feed"
+    },
+    "flagged_posts": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "List of flagged post descriptions"
+    },
+    "recommendations": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Improvement recommendations"
+    }
+  }
+}
